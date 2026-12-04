@@ -231,9 +231,16 @@ const NavTabsDesktop = () => {
               </div>
             );
           } else {
+            const NavLink = item.external ? "a" : Link;
             return (
-              <Link
-                to={item.link}
+              <NavLink
+                {...(item.external
+                  ? {
+                      href: item.link,
+                      target: "_blank",
+                      rel: "noopener noreferrer",
+                    }
+                  : { to: item.link })}
                 style={{ textDecoration: "none", color: "unset" }}
                 key={item.id}
               >
@@ -254,7 +261,7 @@ const NavTabsDesktop = () => {
                     {item.page}
                   </Typography>
                 </Button>
-              </Link>
+              </NavLink>
             );
           }
         })}

@@ -5,6 +5,7 @@ import { BsFillCameraFill, BsCalendarEventFill } from "react-icons/bs";
 import { AiFillPicture, AiFillMail } from "react-icons/ai";
 import { GrDocumentDownload } from "react-icons/gr";
 import { MdNewspaper } from "react-icons/md";
+import { FaShoppingBag } from "react-icons/fa";
 
 const navLinksDesktop = [
   { page: "Home", link: "/", id: 0, icon: FaHome },
@@ -40,6 +41,13 @@ const navLinksDesktop = [
     ],
   },
   { page: "SHOWS", link: "/calendar", id: 9, icon: BsCalendarEventFill },
+  {
+    page: "SHOP",
+    link: "https://joanfortguitar.bandcamp.com/",
+    id: 12,
+    icon: FaShoppingBag,
+    external: true,
+  },
   { page: "CONTACT", link: "/contact", id: 10, icon: AiFillMail },
 ];
 
